@@ -8,6 +8,6 @@ pydantic-settings>=2.16.3
 passlib[bcrypt]>=1.9.5
 python-jose[cryptography]>=3.5.0
 httpx>=0.29.0
-python-multipart>=0.0.12
+python-multipart>=0.0.34
 pytest>=9.2.0
 
